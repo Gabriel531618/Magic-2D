@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Rainbow Wizard</string>
+    <string name="game_title">RAINBOW WIZARD</string>
+    <string name="game_subtitle">Infinite Mossy Cavern • 24 Wizards &amp; Staffs</string>
+    <string name="play_game">PLAY GAME</string>
+    <string name="wizard_shop">WIZARD SHOP</string>
+    <string name="shop_title">ARCANE CAVERN SHOP</string>
+    <string name="resume_game">RESUME</string>
+    <string name="cd_toggle_audio">Toggle Audio</string>
+    <string name="cd_main_menu">Main Menu</string>
+    <string name="cd_open_shop">Open Wizard Shop</string>
+    <string name="cd_move_left">Move Left</string>
+    <string name="cd_move_right">Move Right</string>
+    <string name="cd_sprint">Sprint</string>
+    <string name="cd_cast_magic">Cast Magic</string>
+    <string name="cd_jump">Jump</string>
+</resources>

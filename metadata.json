@@ -1,0 +1,6 @@
+{
+  "name": "Rainbow Wizard",
+  "description": "Infinite Mossy Cavern 2D wizard platformer with 19 unlockable wizards, glowing staffs, magic styles, and arcane upgrades.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
